@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="products_loading">Đang tải danh sách sản phẩm...</string>
+    <string name="products_load_failed">Không tải được danh sách sản phẩm</string>
+    <string name="products_pending_form">Chức năng này sẽ nối với máy chủ ở bước sau.</string>
+    <string name="products_saving">Đang lưu...</string>
+    <string name="products_not_ready">Dữ liệu chưa tải xong, hãy thử lại sau giây lát.</string>
+    <string name="products_status_failed">Đã lưu thông tin nhưng chưa đổi được trạng thái: %1$s</string>
+    <string name="error_sku_invalid">SKU chỉ gồm chữ không dấu, số, dấu chấm, gạch dưới, gạch ngang (không có khoảng trắng)</string>
+    <string name="variant_status_failed">Đã lưu biến thể nhưng chưa đổi được trạng thái: %1$s</string>
+</resources>

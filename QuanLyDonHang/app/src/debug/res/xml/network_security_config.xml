@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<network-security-config>
+    <!--
+        CHI DUNG CHO BAN DEBUG (file nay nam trong src/debug, ban release khong co).
+        Cho phep http (khong ma hoa) toi dung dia chi 10.0.2.2 cua may ao.
+        Khong duoc coi day la cau hinh bao mat cho moi truong that: ban that phai dung https.
+    -->
+    <domain-config cleartextTrafficPermitted="true">
+        <domain includeSubdomains="false">10.0.2.2</domain>
+    </domain-config>
+</network-security-config>

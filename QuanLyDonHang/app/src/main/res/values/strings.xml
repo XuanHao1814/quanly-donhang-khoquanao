@@ -1,0 +1,33 @@
+<resources>
+    <string name="app_name">Quản lý đơn hàng</string>
+
+    <string name="login_title">Cửa hàng quần áo trẻ em</string>
+    <string name="login_subtitle">Quản lý đơn hàng và kho hàng</string>
+    <string name="hint_username">Tên đăng nhập</string>
+    <string name="hint_password">Mật khẩu</string>
+    <string name="button_login">Đăng nhập</string>
+    <string name="error_username_empty">Vui lòng nhập tên đăng nhập</string>
+    <string name="error_password_empty">Vui lòng nhập mật khẩu</string>
+    <string name="toast_welcome">Xin chào %1$s (%2$s)</string>
+
+    <string name="home_hello">Xin chào,</string>
+    <string name="role_owner">Chủ cửa hàng (OWNER)</string>
+    <string name="role_staff">Nhân viên (STAFF)</string>
+    <string name="home_default_name">Bạn</string>
+
+    <string name="stat_orders_value">–</string>
+    <string name="stat_orders_label">Đơn hôm nay</string>
+    <string name="stat_revenue_value">–</string>
+    <string name="stat_revenue_label">Doanh thu tháng</string>
+    <string name="stat_low_value">–</string>
+    <string name="stat_low_label">Sắp hết hàng</string>
+
+    <string name="home_menu_title">Chức năng</string>
+    <string name="menu_products">Sản phẩm</string>
+    <string name="menu_customers">Khách hàng</string>
+    <string name="menu_orders">Đơn hàng</string>
+    <string name="menu_stock">Tồn kho</string>
+    <string name="menu_reports">Thống kê</string>
+    <string name="menu_staff">Nhân viên</string>
+    <string name="button_logout">Đăng xuất</string>
+</resources>

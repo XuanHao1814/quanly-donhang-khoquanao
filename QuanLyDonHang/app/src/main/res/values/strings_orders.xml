@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="orders_title">Đơn hàng</string>
+    <string name="orders_search_hint">Tìm theo mã đơn hoặc tên khách hàng</string>
+    <string name="orders_count">%1$d đơn hàng</string>
+    <string name="orders_empty">Không tìm thấy đơn hàng nào</string>
+    <string name="orders_add">+ Tạo đơn</string>
+
+    <string name="tab_order_all">Tất cả</string>
+    <string name="tab_order_draft">Nháp</string>
+    <string name="tab_order_confirmed">Đã xác nhận</string>
+    <string name="tab_order_shipping">Đang giao</string>
+    <string name="tab_order_completed">Hoàn tất</string>
+    <string name="tab_order_cancelled">Đã hủy</string>
+
+    <string name="order_status_draft">Nháp</string>
+    <string name="order_status_confirmed">Đã xác nhận</string>
+    <string name="order_status_shipping">Đang giao</string>
+    <string name="order_status_completed">Hoàn tất</string>
+    <string name="order_status_cancelled">Đã hủy</string>
+
+    <string name="order_code">Đơn #%1$d</string>
+    <string name="order_meta">%1$s · %2$d sản phẩm</string>
+    <string name="order_total">Tổng: %1$s đ</string>
+
+    <string name="toast_order_detail">Chi tiết đơn #%1$d sẽ làm ở bước sau</string>
+    <string name="toast_order_add">Tạo đơn hàng sẽ làm ở bước sau</string>
+</resources>

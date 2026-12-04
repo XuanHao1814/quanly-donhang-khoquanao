@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="stock_title">Tồn kho</string>
+    <string name="stock_search_hint">Tìm theo SKU, tên sản phẩm hoặc màu</string>
+    <string name="stock_summary">%1$d biến thể · Tổng tồn: %2$d</string>
+    <string name="stock_empty">Không có biến thể nào</string>
+    <string name="stock_sample_note">Dữ liệu từ máy chủ.</string>
+
+    <string name="tab_stock_all">Tất cả</string>
+    <string name="tab_stock_low">Sắp hết hàng</string>
+
+    <string name="stock_qty_label">Tồn kho</string>
+    <string name="stock_threshold">Ngưỡng cảnh báo: %1$d</string>
+    <string name="stock_import_hint">Bấm để nhập hàng</string>
+
+    <string name="stock_dialog_title">Nhập hàng</string>
+    <string name="stock_dialog_variant">%1$s · %2$s · %3$s · Cỡ %4$s</string>
+    <string name="stock_dialog_current">Tồn kho hiện tại: %1$d</string>
+    <string name="stock_dialog_after">Tồn kho sau khi nhập: %1$d</string>
+    <string name="hint_import_qty">Số lượng nhập (1 đến 100000)</string>
+    <string name="error_import_qty">Số lượng phải từ 1 đến 100000</string>
+    <string name="button_import_stock">Nhập kho</string>
+    <string name="toast_stock_imported">Đã nhập %1$d cho %2$s, tồn kho mới: %3$d</string>
+</resources>

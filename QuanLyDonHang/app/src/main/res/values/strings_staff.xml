@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="staff_title">Nhân viên</string>
+    <string name="staff_count">%1$d tài khoản</string>
+    <string name="staff_loading">Đang tải tài khoản…</string>
+    <string name="staff_load_error">Không tải được danh sách: %1$s</string>
+    <string name="staff_owner_only">Chỉ chủ cửa hàng mới quản lý được tài khoản</string>
+    <string name="staff_add">+ Thêm nhân viên</string>
+    <string name="staff_footer_note">Danh sách lấy từ máy chủ. Ứng dụng không lưu mật khẩu.</string>
+
+    <string name="staff_active">Đang hoạt động</string>
+    <string name="staff_locked">Đã khóa</string>
+    <string name="staff_action_reset">Đặt lại mật khẩu</string>
+    <string name="staff_action_lock">Khóa tài khoản</string>
+    <string name="staff_action_unlock">Mở khóa</string>
+    <string name="staff_note_owner">Tài khoản chủ cửa hàng không thể khóa hoặc đặt lại mật khẩu tại đây.</string>
+    <string name="staff_username_line">Tên đăng nhập: %1$s</string>
+
+
+    <string name="staff_add_title">Thêm nhân viên</string>
+    <string name="hint_staff_username">Tên đăng nhập</string>
+    <string name="hint_staff_fullname">Họ tên</string>
+    <string name="hint_staff_password">Mật khẩu (12 đến 72 ký tự)</string>
+    <string name="hint_staff_password_confirm">Nhập lại mật khẩu</string>
+    <string name="staff_password_note">Mật khẩu có ít nhất 12 ký tự, gồm cả chữ và số. Chỉ dùng mật khẩu tạm khi thử, không dùng mật khẩu thật của bạn. Ứng dụng không lưu mật khẩu; máy chủ mã hóa bằng BCrypt. Nhân viên không tự đổi được mật khẩu, chỉ chủ cửa hàng đặt lại.</string>    <string name="button_staff_save">Tạo tài khoản</string>
+    <string name="staff_saving">Đang gửi…</string>
+
+    <string name="staff_reset_title">Đặt lại mật khẩu</string>
+    <string name="staff_reset_user">Tài khoản: %1$s</string>
+    <string name="button_staff_reset_save">Đặt mật khẩu</string>
+
+    <string name="staff_lock_title">Khóa tài khoản?</string>
+    <string name="staff_lock_message">Khóa tài khoản %1$s? Người này sẽ bị đăng xuất và không đăng nhập được cho đến khi mở khóa.</string>
+    <string name="button_staff_lock">Khóa</string>
+
+    <string name="staff_error_username_empty">Vui lòng nhập tên đăng nhập</string>
+    <string name="staff_error_username_format">Tên đăng nhập 3 đến 50 ký tự, chỉ gồm chữ không dấu, số, dấu chấm, gạch dưới và gạch ngang</string>
+    <string name="staff_error_fullname_empty">Vui lòng nhập họ tên</string>
+    <string name="staff_error_fullname_long">Họ tên tối đa 100 ký tự</string>
+    <string name="staff_error_password_empty">Vui lòng nhập mật khẩu</string>
+    <string name="staff_error_password_short">Mật khẩu tối thiểu 12 ký tự</string>
+    <string name="staff_error_password_long">Mật khẩu quá dài (tối đa 72 byte)</string>
+    <string name="staff_error_password_letter_digit">Mật khẩu phải có cả chữ và số</string>
+    <string name="staff_error_password_same_username">Mật khẩu không được trùng tên đăng nhập</string>
+    <string name="staff_error_password_mismatch">Hai mật khẩu không khớp</string>
+
+    <string name="staff_toast_added">Đã tạo tài khoản %1$s</string>
+    <string name="staff_toast_locked">Đã khóa tài khoản %1$s</string>
+    <string name="staff_toast_unlocked">Đã mở khóa tài khoản %1$s</string>
+    <string name="staff_toast_reset">Đã đặt lại mật khẩu cho %1$s. Người này đăng nhập lại bằng mật khẩu mới</string>
+    <string name="staff_error_title">Không thực hiện được</string>
+    <string name="staff_ok">Đã hiểu</string>
+</resources>

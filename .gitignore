@@ -1,0 +1,23 @@
+# ===== BÍ MẬT: không bao giờ đưa lên GitHub =====
+application.properties
+application-*.properties
+!application-example.properties
+.env
+*.jks
+*.keystore
+local.properties
+
+# ===== Dữ liệu thật và tài liệu cá nhân =====
+quanlydonhang_du_lieu_sach.sql
+*.docx
+*.zip
+*.apk
+
+# ===== File sinh ra khi build / IDE =====
+target/
+build/
+.gradle/
+.idea/
+*.iml
+.vscode/
+.DS_Store

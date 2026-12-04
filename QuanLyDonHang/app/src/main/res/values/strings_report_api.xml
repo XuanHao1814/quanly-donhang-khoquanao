@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="report_note_loading">Đang tải số liệu…</string>
+    <string name="report_note_updated">Số liệu từ máy chủ, cập nhật lúc %1$s</string>
+    <string name="report_note_error">Không tải được số liệu: %1$s</string>
+    <string name="report_section_low_plain">Sắp hết hàng</string>
+    <string name="report_loading_value">…</string>
+</resources>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="products_title">Sản phẩm</string>
+    <string name="products_search_hint">Tìm theo tên hoặc loại sản phẩm</string>
+    <string name="tab_all">Tất cả</string>
+    <string name="tab_active">Đang bán</string>
+    <string name="tab_inactive">Ngừng bán</string>
+    <string name="products_empty">Không tìm thấy sản phẩm nào</string>
+    <string name="products_add">+ Thêm sản phẩm</string>
+    <string name="products_sample_note">Dữ liệu từ máy chủ. Thêm và sửa sẽ nối ở bước sau.</string>
+    <string name="status_on">Đang bán</string>
+    <string name="status_off">Ngừng bán</string>
+    <string name="product_variant_count">%1$d biến thể</string>
+    <string name="product_stock">Tồn kho: %1$d</string>
+    <string name="product_out_of_stock">Hết hàng</string>
+    <string name="price_single">%1$s đ</string>
+    <string name="price_range">%1$s – %2$s đ</string>
+    <string name="toast_product_detail">Chi tiết sản phẩm %1$s sẽ làm ở bước sau</string>
+    <string name="toast_product_add">Thêm sản phẩm sẽ làm ở bước sau</string>
+</resources>

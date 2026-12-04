@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="stock_loading">Đang tải tồn kho...</string>
+    <string name="stock_load_failed">Không tải được tồn kho</string>
+</resources>

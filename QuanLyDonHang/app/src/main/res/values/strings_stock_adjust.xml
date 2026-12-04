@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="stock_adjust_button">Điều chỉnh tồn</string>
+    <string name="stock_adjust_title">Điều chỉnh tồn kho</string>
+    <string name="hint_adjust_qty">Số lượng thực tế (0 đến 1000000)</string>
+    <string name="adjust_reason_label">Lý do điều chỉnh</string>
+    <string name="adjust_reason_stocktake">Kiểm kê</string>
+    <string name="adjust_reason_damaged">Hàng hỏng</string>
+    <string name="adjust_reason_lost">Mất hàng</string>
+    <string name="adjust_reason_other">Khác</string>
+    <string name="hint_adjust_note">Ghi chú (tối đa 200 ký tự)</string>
+    <string name="adjust_diff_none">Nhập số lượng thực tế để xem thay đổi</string>
+    <string name="adjust_diff">Thay đổi: %1$+d, tồn mới: %2$d</string>
+    <string name="adjust_error_qty">Số lượng phải từ 0 đến 1000000</string>
+    <string name="adjust_error_same">Số lượng mới bằng tồn kho hiện tại, không cần điều chỉnh</string>
+    <string name="adjust_error_reason">Vui lòng chọn lý do</string>
+    <string name="adjust_error_decrease_only">Hàng hỏng hoặc mất hàng chỉ dùng để giảm tồn kho</string>
+    <string name="adjust_error_note_other">Chọn lý do Khác thì phải nhập ghi chú</string>
+    <string name="button_adjust_stock">Điều chỉnh</string>
+    <string name="adjust_sending">Đang gửi…</string>
+    <string name="toast_stock_adjusted">Đã điều chỉnh %1$s: %2$+d, tồn kho mới: %3$d</string>
+</resources>

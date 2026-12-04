@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="customers_loading">Đang tải danh sách khách hàng...</string>
+    <string name="customers_load_failed">Không tải được danh sách khách hàng</string>
+    <string name="cdetail_orders_unavailable">Chưa có số liệu từ máy chủ</string>
+    <string name="cform_saving">Đang lưu...</string>
+</resources>

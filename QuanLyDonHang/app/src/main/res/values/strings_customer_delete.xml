@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="cdetail_delete">Xóa khách hàng</string>
+    <string name="cdelete_title">Xóa khách hàng?</string>
+    <string name="cdelete_message">Bạn sắp xóa khách hàng %1$s. Nếu chưa có đơn hàng nào, khách sẽ bị xóa hẳn. Nếu đã có đơn hàng, khách chỉ bị ẩn khỏi danh sách và khỏi hộp chọn khi tạo đơn, lịch sử đơn vẫn được giữ nguyên. Không thể hoàn tác.</string>    <string name="cdelete_confirm">Xóa</string>
+    <string name="cdelete_deleting">Đang xóa...</string>
+    <string name="cdelete_done">Đã xóa khách hàng</string>
+    <string name="cdelete_error_title">Không xóa được khách hàng</string>
+</resources>

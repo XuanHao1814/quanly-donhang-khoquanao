@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="oform_lines_title">Sản phẩm trong đơn (%1$d)</string>
+    <string name="oform_button_add_line">+ Thêm sản phẩm</string>
+    <string name="oform_lines_empty">Chưa có sản phẩm nào. Bấm Thêm sản phẩm để chọn.</string>
+    <string name="oform_line_price_stock">%1$s đ · Tồn kho: %2$d</string>
+    <string name="oform_button_remove">Xóa</string>
+    <string name="oform_minus">−</string>
+    <string name="oform_plus">+</string>
+
+    <string name="oform_pickv_title">Chọn sản phẩm</string>
+    <string name="oform_pickv_search_hint">Tìm theo tên, SKU, màu hoặc cỡ</string>
+    <string name="oform_pickv_loading">Đang tải danh sách sản phẩm...</string>
+    <string name="oform_pickv_empty">Không có sản phẩm phù hợp</string>
+    <string name="oform_pickv_sub">Màu %1$s · Cỡ %2$s · %3$s đ · Tồn %4$d</string>
+    <string name="oform_pickv_out">Màu %1$s · Cỡ %2$s · %3$s đ · Hết hàng</string>
+
+    <string name="oform_qty_title">Nhập số lượng</string>
+    <string name="oform_qty_hint">Số lượng (1 đến %1$d)</string>
+    <string name="oform_qty_ok">Đồng ý</string>
+    <string name="oform_error_qty">Số lượng phải từ 1 đến %1$d</string>
+    <string name="oform_toast_max_qty">Tối đa %1$d cho %2$s (theo tồn kho và giới hạn mỗi dòng)</string>
+    <string name="oform_toast_max_lines">Một đơn tối đa 50 dòng sản phẩm</string>
+
+    <string name="oform_error_no_lines">Vui lòng thêm ít nhất một sản phẩm</string>
+    <string name="oform_error_line_stock">%1$s: số lượng vượt tồn kho (%2$d)</string>
+    <string name="oform_error_discount_over">Giảm giá không được lớn hơn tiền hàng</string>
+
+    <string name="oform_subtotal">Tạm tính: %1$s đ</string>
+    <string name="oform_discount_line">Giảm giá: -%1$s đ</string>
+    <string name="oform_shipping_line">Phí vận chuyển: %1$s đ</string>
+    <string name="oform_total">Tổng cộng: %1$s đ</string>
+    <string name="oform_total_invalid">Tổng cộng: —</string>
+    <string name="oform_totals_note">Số tiền chỉ để xem trước. Máy chủ sẽ tự kiểm tra giá, tồn kho và tính lại khi lưu.</string>
+    <string name="oform_checked_lines">Hợp lệ: %1$s, %2$d sản phẩm, tạm tính %3$s đ, giảm giá %4$s đ, phí ship %5$s đ, tổng %6$s đ. Bước A3 sẽ gửi lên máy chủ.</string>
+</resources>

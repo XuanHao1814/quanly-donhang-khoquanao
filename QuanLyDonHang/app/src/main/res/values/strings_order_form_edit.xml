@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="oform_title_edit">Sửa đơn nháp</string>
+    <string name="oform_button_save_edit">Lưu thay đổi</string>
+    <string name="oform_loading">Đang tải đơn...</string>
+    <string name="oform_saved_edit">Đã lưu thay đổi cho đơn %1$s</string>
+    <string name="oform_edit_not_draft">Chỉ sửa được đơn nháp. Đơn này không còn ở trạng thái Nháp.</string>
+    <string name="oform_edit_problem">Một số dòng không còn bán được (ngừng kinh doanh hoặc vượt tồn kho hiện tại). Hãy sửa hoặc xóa các dòng đó rồi lưu.</string>
+    <string name="oform_edit_price_changed">Giá một số sản phẩm đã thay đổi. Màn hình đang hiện giá hiện tại và máy chủ sẽ lưu theo giá này.</string>
+    <string name="oform_detail_edit">Sửa đơn nháp</string>
+</resources>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="customers_title">Khách hàng</string>
+    <string name="customers_search_hint">Tìm theo tên hoặc số điện thoại</string>
+    <string name="customers_count">%1$d khách hàng</string>
+    <string name="customers_empty">Không tìm thấy khách hàng nào</string>
+    <string name="customers_add">+ Thêm khách hàng</string>
+    <string name="customer_orders">%1$d đơn hàng</string>
+    <string name="customer_no_orders">Chưa có đơn hàng</string>
+    <string name="toast_customer_detail">Chi tiết khách hàng %1$s sẽ làm ở bước sau</string>
+    <string name="toast_customer_add">Thêm khách hàng sẽ làm ở bước sau</string>
+</resources>

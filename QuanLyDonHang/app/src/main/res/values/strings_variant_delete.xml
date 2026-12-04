@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="variant_delete">Xóa biến thể</string>
+    <string name="vdelete_title">Xóa biến thể?</string>
+    <string name="vdelete_message">Bạn sắp xóa biến thể %1$s. Chỉ xóa được khi biến thể chưa từng nhập kho và chưa nằm trong đơn hàng nào. Nếu đã có lịch sử, hãy dùng Ngừng kinh doanh thay vì xóa. Không thể hoàn tác.</string>
+    <string name="vdelete_confirm">Xóa</string>
+    <string name="vdelete_deleting">Đang xóa...</string>
+    <string name="vdelete_done">Đã xóa biến thể</string>
+    <string name="vdelete_error_title">Không xóa được biến thể</string>
+    <string name="vstop_title">Ngừng kinh doanh biến thể?</string>
+    <string name="vstop_message">Biến thể %1$s còn tồn %2$d cái. Ngừng kinh doanh thì không thêm được vào đơn mới, tồn kho vẫn được giữ và theo dõi. Có thể bật lại bất cứ lúc nào.</string>
+    <string name="vstop_confirm">Vẫn ngừng</string>
+</resources>

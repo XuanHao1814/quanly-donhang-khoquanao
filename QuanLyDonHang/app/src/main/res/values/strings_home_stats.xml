@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="stat_note_loading">Đang tải số liệu…</string>
+    <string name="stat_note_updated">Số liệu từ máy chủ, cập nhật lúc %1$s</string>
+    <string name="stat_note_error">Không tải được số liệu: %1$s</string>
+</resources>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="stock_history_button">Lịch sử kho</string>
+    <string name="stock_history_title">Lịch sử kho</string>
+    <string name="history_owner_only">Chỉ chủ cửa hàng xem được lịch sử kho</string>
+
+    <string name="history_period_today">Hôm nay</string>
+    <string name="history_period_week">7 ngày qua</string>
+    <string name="history_period_all">Tất cả</string>
+
+    <string name="history_type_all">Tất cả</string>
+    <string name="history_type_import">Nhập hàng</string>
+    <string name="history_type_sale">Bán hàng</string>
+    <string name="history_type_return">Hoàn kho</string>
+    <string name="history_type_adjust">Điều chỉnh</string>
+    <string name="history_type_manual">Xuất tay</string>
+
+    <string name="history_label_import">Nhập hàng</string>
+    <string name="history_label_manual">Xuất kho thủ công</string>
+    <string name="history_label_adjust">Điều chỉnh tồn kho</string>
+    <string name="history_label_sale">Bán hàng (trừ kho cho đơn)</string>
+    <string name="history_label_return">Hoàn kho (hủy đơn)</string>
+
+    <string name="history_loading">Đang tải lịch sử…</string>
+    <string name="history_load_failed">Không tải được lịch sử kho</string>
+    <string name="history_empty">Không có dòng lịch sử nào trong khoảng này</string>
+    <string name="history_summary">%1$d dòng, mới nhất ở trên</string>
+    <string name="history_summary_limit">%1$d dòng mới nhất (đã đạt giới hạn %2$d, hãy thu hẹp thời gian hoặc loại)</string>
+    <string name="history_by">Người thao tác: %1$s</string>
+    <string name="history_qty">Tồn kho: %1$d → %2$d</string>
+</resources>

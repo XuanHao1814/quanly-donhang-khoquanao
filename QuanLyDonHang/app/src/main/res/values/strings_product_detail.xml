@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="product_detail_title">Chi tiết sản phẩm</string>
+    <string name="product_add_title">Thêm sản phẩm</string>
+    <string name="hint_product_name">Tên sản phẩm</string>
+    <string name="hint_product_category">Loại sản phẩm</string>
+    <string name="hint_product_description">Mô tả (không bắt buộc)</string>
+    <string name="button_save_product">Lưu sản phẩm</string>
+    <string name="error_name_empty">Vui lòng nhập tên sản phẩm</string>
+    <string name="error_name_long">Tên sản phẩm tối đa 150 ký tự</string>
+    <string name="error_category_empty">Vui lòng chọn loại sản phẩm</string>
+    <string name="error_description_long">Mô tả tối đa 2000 ký tự</string>
+    <string name="toast_product_saved">Đã lưu sản phẩm</string>
+    <string name="toast_product_not_found">Không tìm thấy sản phẩm</string>
+    <string name="read_only_note">Bạn chỉ có quyền xem. Chỉ chủ cửa hàng mới được sửa sản phẩm.</string>
+
+    <string name="variants_title">Biến thể (%1$d)</string>
+    <string name="variants_title_plain">Biến thể</string>
+    <string name="variants_empty">Sản phẩm chưa có biến thể</string>
+    <string name="variants_create_note">Hãy lưu sản phẩm trước, sau đó mới thêm biến thể</string>
+
+
+    <string name="variant_color_size">%1$s · Cỡ %2$s</string>
+    <string name="variant_price">Giá bán: %1$s đ</string>
+    <string name="variant_cost">Giá vốn: %1$s đ</string>
+    <string name="variant_cost_missing">Giá vốn: chưa nhập</string>
+    <string name="variant_stock">Tồn kho: %1$d (ngưỡng cảnh báo %2$d)</string>
+    <string name="variant_low">Sắp hết hàng</string>
+
+</resources>

@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="oform_title">Tạo đơn hàng</string>
+    <string name="oform_section_customer">Khách hàng</string>
+    <string name="oform_customer_none">Chưa chọn khách hàng</string>
+    <string name="oform_customer_phone">Điện thoại: %1$s</string>
+    <string name="oform_button_pick">Chọn khách</string>
+    <string name="oform_button_change">Đổi khách</string>
+    <string name="oform_section_receiver">Thông tin giao hàng</string>
+    <string name="oform_hint_name">Người nhận</string>
+    <string name="oform_hint_phone">Số điện thoại người nhận (có thể để trống)</string>
+    <string name="oform_hint_address">Địa chỉ giao hàng</string>
+    <string name="oform_section_money">Phí và giảm giá</string>
+    <string name="oform_hint_shipping">Phí vận chuyển</string>
+    <string name="oform_hint_discount">Giảm giá</string>
+    <string name="oform_hint_note">Ghi chú (có thể để trống)</string>
+    <string name="oform_button_save">Lưu nháp</string>
+
+    <string name="oform_pick_title">Chọn khách hàng</string>
+    <string name="oform_pick_search_hint">Tìm theo tên hoặc số điện thoại</string>
+    <string name="oform_pick_loading">Đang tải danh sách khách hàng...</string>
+    <string name="oform_pick_empty">Không có khách hàng phù hợp</string>
+    <string name="oform_pick_new">+ Thêm khách hàng mới</string>
+
+    <string name="oform_error_customer">Vui lòng chọn khách hàng</string>
+    <string name="oform_error_name_empty">Vui lòng nhập tên người nhận</string>
+    <string name="oform_error_name_long">Tên người nhận tối đa 100 ký tự</string>
+    <string name="oform_error_phone_invalid">Gồm 8 đến 20 ký tự: chữ số, dấu +, -, ., khoảng trắng, ngoặc</string>
+    <string name="oform_error_address_empty">Vui lòng nhập địa chỉ giao hàng</string>
+    <string name="oform_error_address_long">Địa chỉ tối đa 255 ký tự</string>
+    <string name="oform_error_note_long">Ghi chú tối đa 255 ký tự</string>
+    <string name="oform_error_money_invalid">Số tiền không hợp lệ</string>
+    <string name="oform_error_money_big">Tối đa %1$s đ</string>
+
+    <string name="oform_checked">Dữ liệu hợp lệ: %1$s, phí ship %2$s đ, giảm giá %3$s đ. Bước tiếp theo sẽ thêm sản phẩm để lưu đơn.</string>
+</resources>

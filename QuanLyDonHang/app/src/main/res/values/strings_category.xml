@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="cat_open_button">Quản lý danh mục</string>
+    <string name="cat_title">Danh mục</string>
+    <string name="cat_add">Thêm danh mục</string>
+    <string name="cat_loading">Đang tải danh mục…</string>
+    <string name="cat_empty">Chưa có danh mục nào</string>
+    <string name="cat_no_description">Không có mô tả</string>
+    <string name="cat_dialog_add">Thêm danh mục</string>
+    <string name="cat_dialog_edit">Sửa danh mục</string>
+    <string name="cat_hint_name">Tên danh mục</string>
+    <string name="cat_hint_description">Mô tả (không bắt buộc)</string>
+    <string name="cat_save">Lưu</string>
+    <string name="cat_saving">Đang lưu…</string>
+    <string name="cat_cancel">Hủy</string>
+    <string name="cat_delete">Xóa danh mục</string>
+    <string name="cat_deleting">Đang xóa…</string>
+    <string name="cat_error_name_empty">Vui lòng nhập tên danh mục</string>
+    <string name="cat_error_name_long">Tên danh mục tối đa 100 ký tự</string>
+    <string name="cat_error_description_long">Mô tả tối đa 255 ký tự</string>
+    <string name="cat_toast_saved">Đã lưu danh mục</string>
+    <string name="cat_status_failed">Đã lưu danh mục nhưng đổi trạng thái bị lỗi: %1$s</string>
+    <string name="cat_delete_title">Xóa danh mục?</string>
+    <string name="cat_delete_message">Bạn sắp xóa danh mục %1$s. Chỉ xóa được khi danh mục không còn sản phẩm nào. Nếu còn sản phẩm, hãy ngừng kinh doanh danh mục.</string>
+    <string name="cat_delete_confirm">Xóa</string>
+    <string name="cat_delete_cancel">Không</string>
+    <string name="cat_delete_error_title">Không xóa được</string>
+    <string name="cat_ok">Đã hiểu</string>
+</resources>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="prodel_button">Xóa sản phẩm</string>
+    <string name="prodel_title">Xóa sản phẩm?</string>
+    <string name="prodel_message">Bạn sắp xóa sản phẩm %1$s. Chỉ xóa được khi sản phẩm và các biến thể của nó chưa từng có tồn kho, lịch sử kho hay đơn hàng; khi đó các biến thể cũng bị xóa cùng. Nếu không xóa được, hãy ngừng kinh doanh.</string>
+    <string name="prodel_confirm">Xóa</string>
+    <string name="prodel_cancel">Không</string>
+    <string name="prodel_deleting">Đang xóa…</string>
+    <string name="prodel_error_title">Không xóa được</string>
+    <string name="prodel_ok">Đã hiểu</string>
+    <string name="prodel_stop_title">Ngừng kinh doanh sản phẩm?</string>
+    <string name="prodel_stop_message">%1$s còn tồn %2$d cái ở các biến thể. Ngừng kinh doanh thì sản phẩm không được chọn khi tạo đơn mới, nhưng tồn kho vẫn được giữ và theo dõi. Tiếp tục?</string>
+    <string name="prodel_stop_confirm">Vẫn ngừng</string>
+</resources>

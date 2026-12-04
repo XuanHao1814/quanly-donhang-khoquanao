@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!--
+        Chi ban debug. Android 17 chan ung dung (nham muc tieu SDK 37) ket noi toi dia chi
+        mang cuc bo neu thieu quyen nay. Ban that goi API qua https cong khai nen khong can.
+    -->
+    <uses-permission android:name="android.permission.ACCESS_LOCAL_NETWORK" />
+
+    <!-- Chi ban debug: dung cau hinh mang cho phep http toi 10.0.2.2 -->
+    <application android:networkSecurityConfig="@xml/network_security_config" />
+
+</manifest>

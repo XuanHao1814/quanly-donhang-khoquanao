@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="order_not_found">Không tìm thấy đơn hàng</string>
+    <string name="order_created">Ngày tạo: %1$s</string>
+    <string name="order_section_customer">Khách hàng</string>
+    <string name="order_section_lines">Sản phẩm trong đơn (%1$d)</string>
+    <string name="order_section_history">Lịch sử trạng thái</string>
+    <string name="order_customer_phone">Điện thoại: %1$s</string>
+    <string name="order_customer_address">Địa chỉ: %1$s</string>
+    <string name="order_customer_unknown">Chưa có thông tin liên hệ</string>
+    <string name="order_line_variant">%1$s · %2$s · Cỡ %3$s</string>
+    <string name="order_line_qty_price">%1$d × %2$s đ</string>
+    <string name="order_line_total">%1$s đ</string>
+
+    <string name="order_action_confirm">Xác nhận đơn</string>
+    <string name="order_action_ship">Giao hàng</string>
+    <string name="order_action_complete">Hoàn tất đơn</string>
+    <string name="order_action_cancel">Hủy đơn</string>
+
+    <string name="button_dialog_ok">Đồng ý</string>
+    <string name="button_dialog_back">Không</string>
+    <string name="button_confirm_cancel_order">Xác nhận hủy</string>
+
+    <string name="dialog_confirm_title">Xác nhận đơn #%1$d?</string>
+    <string name="dialog_confirm_message">Xác nhận sẽ trừ tồn kho các sản phẩm trong đơn.</string>
+    <string name="dialog_ship_title">Giao đơn #%1$d?</string>
+    <string name="dialog_ship_message">Đơn sẽ chuyển sang trạng thái Đang giao. Tồn kho không thay đổi ở bước này.</string>
+    <string name="dialog_complete_title">Hoàn tất đơn #%1$d?</string>
+    <string name="dialog_complete_message">Đơn sẽ được tính vào doanh thu theo ngày hoàn tất. Tồn kho không thay đổi ở bước này.</string>
+    <string name="dialog_cancel_title">Hủy đơn #%1$d?</string>
+    <string name="dialog_cancel_message_draft">Đơn nháp chưa trừ kho nên không hoàn kho.</string>
+    <string name="dialog_cancel_message_stock">Đơn đã trừ kho, hủy đơn sẽ hoàn kho một lần.</string>
+    <string name="hint_cancel_reason">Lý do hủy (bắt buộc)</string>
+    <string name="error_cancel_reason_empty">Vui lòng nhập lý do hủy</string>
+    <string name="error_cancel_reason_long">Lý do hủy tối đa 240 ký tự</string>
+    <string name="history_reason">Lý do: %1$s</string>
+
+    <string name="toast_order_confirmed">Đã xác nhận đơn #%1$d</string>
+    <string name="toast_order_shipping">Đã chuyển đơn #%1$d sang Đang giao</string>
+    <string name="toast_order_completed">Đã hoàn tất đơn #%1$d</string>
+    <string name="toast_order_cancelled">Đã hủy đơn #%1$d</string>
+</resources>

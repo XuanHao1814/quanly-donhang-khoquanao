@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="report_title">Thống kê</string>
+    <string name="report_owner_only">Chỉ chủ cửa hàng mới xem được thống kê</string>
+
+    <string name="tab_report_all">Tất cả</string>
+    <string name="tab_report_7days">7 ngày qua</string>
+    <string name="tab_report_today">Hôm nay</string>
+    <string name="tab_report_month">Tháng này</string>
+    <string name="tab_report_custom">Chọn ngày</string>
+
+    <string name="report_range_title">Chọn khoảng ngày</string>
+    <string name="report_range_label">Từ %1$s đến %2$s</string>
+    <string name="report_range_hint">Bấm lại tab \"Chọn ngày\" để chọn khoảng ngày</string>
+
+    <string name="report_section_revenue">Doanh thu</string>
+    <string name="report_revenue_value">%1$s đ</string>
+    <string name="report_row_completed">Số đơn hoàn tất</string>
+    <string name="report_row_avg">Giá trị đơn trung bình</string>
+    <string name="report_row_profit">Lãi gộp ước tính</string>
+    <string name="report_profit_unknown">Chưa đủ giá vốn</string>
+    <string name="report_none">—</string>
+    <string name="report_money">%1$s đ</string>
+    <string name="report_profit_note">Doanh thu là tổng tiền các đơn Hoàn tất theo ngày hoàn tất (đã trừ giảm giá, có cộng phí vận chuyển). Lãi gộp ước tính = tiền hàng sau giảm giá trừ giá vốn hiện tại, chưa trừ chi phí khác.</string>
+    <string name="report_section_status">Đơn hàng theo trạng thái (tạo trong khoảng này)</string>    <string name="report_row_total_orders">Tổng số đơn</string>
+
+    <string name="report_section_top">Sản phẩm bán chạy (theo số lượng)</string>
+    <string name="report_top_empty">Chưa có đơn hoàn tất trong khoảng này</string>
+    <string name="report_top_qty">Đã bán: %1$d</string>
+
+    <string name="report_section_low">Sắp hết hàng (%1$d)</string>
+    <string name="report_low_empty">Không có biến thể sắp hết hàng</string>
+    <string name="report_low_stock">Tồn %1$d</string>
+    <string name="report_more">và %1$d biến thể khác</string>
+
+</resources>

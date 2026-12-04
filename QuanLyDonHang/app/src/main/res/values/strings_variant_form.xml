@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="button_add_variant">+ Thêm biến thể</string>
+    <string name="variant_dialog_add_title">Thêm biến thể</string>
+    <string name="variant_dialog_edit_title">Sửa biến thể</string>
+
+    <string name="hint_variant_sku">Mã SKU</string>
+    <string name="hint_variant_color">Màu sắc</string>
+    <string name="hint_variant_size">Cỡ</string>
+    <string name="hint_variant_price">Giá bán (đồng)</string>
+    <string name="hint_variant_cost">Giá vốn (đồng, không bắt buộc)</string>
+    <string name="hint_variant_threshold">Ngưỡng cảnh báo (trống = 5)</string>
+
+    <string name="variant_form_stock_new">Tồn kho ban đầu là 0. Muốn thêm hàng, dùng màn hình Nhập hàng (làm ở bước sau).</string>
+    <string name="variant_form_stock_edit">Tồn kho hiện tại: %1$d. Tồn kho chỉ thay đổi qua nhập, xuất kho hoặc đơn hàng, không sửa tại đây.</string>
+
+    <string name="button_save_variant">Lưu</string>
+    <string name="button_cancel_variant">Hủy</string>
+
+    <string name="error_sku_empty">Vui lòng nhập mã SKU</string>
+    <string name="error_sku_long">Mã SKU tối đa 50 ký tự</string>
+    <string name="error_sku_duplicate">Mã SKU này đã tồn tại</string>
+    <string name="error_color_empty">Vui lòng nhập màu sắc</string>
+    <string name="error_color_long">Màu sắc tối đa 30 ký tự</string>
+    <string name="error_size_empty">Vui lòng nhập cỡ</string>
+    <string name="error_size_long">Cỡ tối đa 20 ký tự</string>
+    <string name="error_price_invalid">Giá bán phải từ 1 đồng trở lên</string>
+    <string name="error_cost_invalid">Giá vốn không hợp lệ</string>
+    <string name="error_threshold_invalid">Ngưỡng phải từ 0 đến 100000</string>
+
+    <string name="toast_variant_added">Đã thêm biến thể %1$s</string>
+    <string name="toast_variant_updated">Đã cập nhật biến thể %1$s</string>
+    <string name="toast_variant_owner_only">Chỉ chủ cửa hàng mới được sửa biến thể</string>
+</resources>

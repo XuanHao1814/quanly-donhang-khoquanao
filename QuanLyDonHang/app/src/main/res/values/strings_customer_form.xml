@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="customer_detail_title">Chi tiết khách hàng</string>
+    <string name="cdetail_phone">Điện thoại</string>
+    <string name="cdetail_email">Email</string>
+    <string name="cdetail_address">Địa chỉ</string>
+    <string name="cdetail_note">Ghi chú</string>
+    <string name="cdetail_orders">Số đơn hàng</string>
+    <string name="cdetail_orders_value">%1$d đơn</string>
+    <string name="cdetail_none">Chưa có</string>
+    <string name="cdetail_edit">Sửa thông tin</string>
+
+    <string name="cform_no_address">Chưa có địa chỉ</string>
+    <string name="cform_add_title">Thêm khách hàng</string>
+    <string name="cform_edit_title">Sửa khách hàng</string>
+    <string name="hint_cform_name">Họ tên</string>
+    <string name="hint_cform_phone">Số điện thoại</string>
+    <string name="hint_cform_email">Email (không bắt buộc)</string>
+    <string name="hint_cform_address">Địa chỉ (không bắt buộc)</string>
+    <string name="hint_cform_note">Ghi chú (không bắt buộc)</string>
+    <string name="button_cform_save">Lưu</string>
+
+    <string name="cform_error_name_empty">Vui lòng nhập họ tên khách hàng</string>
+    <string name="cform_error_name_long">Họ tên tối đa 100 ký tự</string>
+    <string name="cform_error_phone_empty">Vui lòng nhập số điện thoại</string>
+    <string name="cform_error_phone_long">Số điện thoại tối đa 20 ký tự</string>
+    <string name="cform_error_phone_invalid">Số điện thoại không hợp lệ (10-11 chữ số, bắt đầu bằng 0 hoặc +84)</string>
+    <string name="cform_error_phone_taken">Số điện thoại đã thuộc về khách hàng khác</string>
+    <string name="cform_error_email_invalid">Email không hợp lệ</string>
+    <string name="cform_error_email_long">Email tối đa 100 ký tự</string>
+    <string name="cform_error_address_long">Địa chỉ tối đa 255 ký tự</string>
+    <string name="cform_error_note_long">Ghi chú tối đa 255 ký tự</string>
+
+    <string name="cform_toast_added">Đã thêm khách hàng %1$s</string>
+    <string name="cform_toast_updated">Đã cập nhật khách hàng %1$s</string>
+</resources>

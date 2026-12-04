@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="oform_saving">Đang lưu...</string>
+    <string name="oform_saved">Đã lưu đơn nháp %1$s</string>
+    <string name="oform_save_error_title">Chưa lưu được đơn</string>
+    <string name="oform_save_tip_stock">Gợi ý: tồn kho hoặc giá có thể đã thay đổi. Hãy xóa dòng sản phẩm rồi thêm lại để lấy số liệu mới, sau đó lưu lại.</string>
+    <string name="oform_save_tip_network">Lưu ý: chưa chắc đơn đã được lưu. Hãy mở danh sách Đơn hàng, tab Nháp để kiểm tra trước khi lưu lại.</string>
+</resources>
